@@ -1,0 +1,11 @@
+indicador,valor,nota
+Replicas,30.0,
+NRMSE calibracion,0.069,fraccion de la altura del pico
+NRMSE validacion,0.079,fraccion de la altura del pico
+NRMSE total,0.072,fraccion de la altura del pico
+Cobertura validacion (%),100.0,dias reales dentro de la banda 95 %
+Cobertura total (%),98.9,dias reales dentro de la banda 95 %
+Dia del pico real,49.0,
+Dia del pico simulado (media),56.3,"IC95 [51.4, 61.1]"
+Diferencia dia del pico,7.3,dias (simulado - real)
+Prueba t dia del pico (p),0.0049,"p > 0,05: no se rechaza que sean iguales"

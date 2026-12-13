@@ -1,0 +1,17 @@
+escenario,indicador,replicas,media,ic95_inf,ic95_sup,dif_vs_base,dif_vs_base_%,p_valor_t
+Base,Pico de infectados,30,199.3,182.3,216.3,,,
+Base,Día del pico,30,62.5,58.1,67.0,,,
+Base,Total infectados,30,864.8,800.0,929.6,,,
+Base,Fallecidos,30,33.2,29.3,37.0,,,
+E1 Cuarentena temprana,Pico de infectados,30,134.4,122.7,146.2,-64.9,-32.5,0.0
+E1 Cuarentena temprana,Día del pico,30,55.4,49.3,61.5,-7.2,-11.5,0.0574
+E1 Cuarentena temprana,Total infectados,30,617.8,566.9,668.7,-247.0,-28.6,0.0
+E1 Cuarentena temprana,Fallecidos,30,25.8,23.4,28.2,-7.4,-22.2,0.0017
+E2 Cuarentena tardía,Pico de infectados,30,178.8,165.1,192.5,-20.5,-10.3,0.0599
+E2 Cuarentena tardía,Día del pico,30,47.7,43.7,51.8,-14.8,-23.7,0.0
+E2 Cuarentena tardía,Total infectados,30,790.6,738.9,842.3,-74.3,-8.6,0.0723
+E2 Cuarentena tardía,Fallecidos,30,32.2,28.9,35.6,-0.9,-2.8,0.7096
+E3 Vacunación,Pico de infectados,30,62.9,56.9,68.9,-136.4,-68.4,0.0
+E3 Vacunación,Día del pico,30,24.5,16.7,32.3,-38.1,-60.9,0.0
+E3 Vacunación,Total infectados,30,259.9,225.7,294.2,-604.9,-69.9,0.0
+E3 Vacunación,Fallecidos,30,12.7,10.9,14.5,-20.5,-61.7,0.0
