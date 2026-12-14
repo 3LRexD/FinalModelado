@@ -38,7 +38,7 @@ python escenarios.py
 
 Fuente de datos: [mauforonda/covid19-bolivia](https://github.com/mauforonda/covid19-bolivia).
 
-## Integrantes (Grupo F)
+## Integrantes
 
 - Coaquira Uriarte Ian Jamid
 - Nina Rojas Josue Emmanuel
